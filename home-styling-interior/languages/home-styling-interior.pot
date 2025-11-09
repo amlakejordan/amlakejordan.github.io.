@@ -1,0 +1,326 @@
+# Copyright (C) 2025 Themes Carts
+# This file is distributed under the GNU General Public License version 2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Home Styling Interior 1.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/home-styling-interior\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-05-30T11:55:28+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: home-styling-interior\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "Home Styling Interior"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+#: functions.php:31
+msgid "https://www.themescarts.com/products/free-interior-wordpress-theme/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "The Home Styling Interior WordPress Theme is a sleek, modern, and professionally designed theme tailored for interior designers, decorators, stylists, and home improvement experts. Ideal for showcasing home interior transformations, mood boards, and curated portfolios, this premium theme is built for interior design studios, freelancers, and even furniture retailers or decor bloggers. Whether you're working on modern interior, Scandinavian interior, bohemian interior, or luxury villa design, this theme adapts beautifully to any style—from small space interior projects to expansive mansion interiors. With full-width banners, interactive galleries, testimonial sliders, and a stylish blog layout, it’s perfect for presenting your home makeover and room renovation ideas. The theme features clean typography, custom section layouts, responsive sliders, and an elegant portfolio showcase—ideal for displaying kitchen interiors, bedroom makeovers, home office designs, or spa-like bathrooms. Fully responsive and retina ready, it ensures a seamless experience across all devices. Personalization options let you reflect your unique aesthetic vision—whether you're highlighting vintage decor, eco-friendly interiors, or statement walls with bold lighting designs. Compatible with Gutenberg and major page builders, this theme makes creating a visually stunning and high-converting website simple—even for beginners. The Home Styling Interior WordPress Theme is your go-to solution for a beautifully functional and feature-rich website that turns visitors into clients."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Themes Carts"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://www.themescarts.com/"
+msgstr ""
+
+#: functions.php:30
+msgid "https://www.themescarts.com/products/home-styling-wordpress-theme/"
+msgstr ""
+
+#: inc/block-patterns.php:18
+msgid "Home Styling Interior Patterns"
+msgstr ""
+
+#: inc/block-patterns.php:19
+msgid "Pages"
+msgstr ""
+
+#: inc/customizer.php:22
+msgid "Home Styling Interior Pro"
+msgstr ""
+
+#: inc/customizer.php:23
+msgid "Buy Pro Theme"
+msgstr ""
+
+#: inc/home-styling-interior-theme-info-page/templates/class-theme-notice.php:93
+msgid "Theme Notice Image"
+msgstr ""
+
+#. translators: %s is the theme name
+#: inc/home-styling-interior-theme-info-page/templates/class-theme-notice.php:109
+msgid "Thank you for installing %s!"
+msgstr ""
+
+#: inc/home-styling-interior-theme-info-page/templates/class-theme-notice.php:121
+#: inc/home-styling-interior-theme-info-page/templates/class-theme-notice.php:126
+msgid "ThemesCarts"
+msgstr ""
+
+#. translators: %1$s: Author Name, %2$s: Link
+#: inc/home-styling-interior-theme-info-page/templates/class-theme-notice.php:125
+msgid "Unlock the full potential of your new store with %1$s! Get started today by visiting %2$s to explore a wide range of ready-to-use patterns and demo templates, designed to enhance your online shopping experience."
+msgstr ""
+
+#: inc/home-styling-interior-theme-info-page/templates/class-theme-notice.php:141
+msgid "Click Here For Theme Info"
+msgstr ""
+
+#: inc/home-styling-interior-theme-info-page/templates/class-theme-notice.php:145
+msgid "Dismiss"
+msgstr ""
+
+#: inc/home-styling-interior-theme-info-page/templates/theme-details.php:25
+msgid "Your Ultimate Block Theme"
+msgstr ""
+
+#: inc/home-styling-interior-theme-info-page/templates/theme-details.php:28
+msgid "Version:-"
+msgstr ""
+
+#: inc/home-styling-interior-theme-info-page/templates/theme-details.php:42
+msgid "View Live Demo"
+msgstr ""
+
+#: inc/home-styling-interior-theme-info-page/templates/theme-details.php:47
+msgid "Free Documentaion"
+msgstr ""
+
+#: inc/home-styling-interior-theme-info-page/templates/theme-details.php:60
+msgid "Hello"
+msgstr ""
+
+#: inc/home-styling-interior-theme-info-page/templates/theme-details.php:61
+msgid "Welcome to"
+msgstr ""
+
+#: inc/home-styling-interior-theme-info-page/templates/theme-details.php:61
+msgid "Free"
+msgstr ""
+
+#: inc/home-styling-interior-theme-info-page/templates/theme-details.php:64
+msgid " ensures your website looks exceptional, offering a smooth and engaging experience. With its stylish design and intuitive layout, it’s crafted to provide seamless navigation, whether you're showcasing destinations, itineraries, or booking options."
+msgstr ""
+
+#: inc/home-styling-interior-theme-info-page/templates/theme-details.php:66
+msgid " theme enhances your site’s appeal with user-friendly functionality."
+msgstr ""
+
+#: inc/patterns/footer-default.php:6
+msgid "Default Footer"
+msgstr ""
+
+#: inc/patterns/header-banner.php:6
+msgid "Header Banner"
+msgstr ""
+
+#: inc/patterns/header-default.php:6
+msgid "Default Header"
+msgstr ""
+
+#: inc/patterns/hidden-404.php:6
+msgid "404 Not Found"
+msgstr ""
+
+#: inc/patterns/inner-banner.php:6
+msgid "Inner Banner"
+msgstr ""
+
+#: inc/patterns/interior-services-section.php:6
+msgid "Interior Services Section"
+msgstr ""
+
+#: inc/patterns/latest-blog.php:6
+msgid "Latest Blogs"
+msgstr ""
+
+#: inc/patterns/sidebar.php:6
+msgid "Sidebar"
+msgstr ""
+
+#: styles/misty-lilac.json
+msgctxt "Style variation name"
+msgid "Misty-Lilac"
+msgstr ""
+
+#: styles/misty-lilac.json
+#: styles/modern-gray.json
+#: styles/sage-green.json
+#: styles/soft-peach.json
+#: styles/steel-blue.json
+#: styles/terracotta.json
+#: theme.json
+msgctxt "Color name"
+msgid "Background"
+msgstr ""
+
+#: styles/misty-lilac.json
+#: styles/modern-gray.json
+#: styles/sage-green.json
+#: styles/soft-peach.json
+#: styles/steel-blue.json
+#: styles/terracotta.json
+#: theme.json
+msgctxt "Color name"
+msgid "Foreground"
+msgstr ""
+
+#: styles/misty-lilac.json
+#: styles/modern-gray.json
+#: styles/sage-green.json
+#: styles/soft-peach.json
+#: styles/steel-blue.json
+#: styles/terracotta.json
+#: theme.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr ""
+
+#: styles/misty-lilac.json
+#: styles/modern-gray.json
+#: styles/sage-green.json
+#: styles/soft-peach.json
+#: styles/steel-blue.json
+#: styles/terracotta.json
+#: theme.json
+msgctxt "Color name"
+msgid "Extra Primary"
+msgstr ""
+
+#: styles/misty-lilac.json
+#: styles/modern-gray.json
+#: styles/sage-green.json
+#: styles/soft-peach.json
+#: styles/steel-blue.json
+#: styles/terracotta.json
+#: theme.json
+msgctxt "Color name"
+msgid "Secondary"
+msgstr ""
+
+#: styles/modern-gray.json
+msgctxt "Style variation name"
+msgid "Modern-Gray"
+msgstr ""
+
+#: styles/sage-green.json
+msgctxt "Style variation name"
+msgid "Sage-Green"
+msgstr ""
+
+#: styles/soft-peach.json
+msgctxt "Style variation name"
+msgid "Soft-Peach"
+msgstr ""
+
+#: styles/steel-blue.json
+msgctxt "Style variation name"
+msgid "Steel-Blue"
+msgstr ""
+
+#: styles/terracotta.json
+msgctxt "Style variation name"
+msgid "Terracotta"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Front Page"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Oswald"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Regular"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Foreground and background"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Foreground and secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Foreground and tertiary"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Link and background"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Link and secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Vertical secondary to tertiary"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Vertical secondary to background"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Vertical tertiary to background"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal primary to foreground"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal secondary to background"
+msgstr ""
